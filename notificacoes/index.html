@@ -342,6 +342,7 @@
         <h2 id="s4-title"></h2>
         <p id="s4-body1"></p>
         <p id="s4-body2"></p>
+        <p id="s4-body3"></p>
       </section>
 
       <section class="card">
@@ -389,9 +390,10 @@
         s3Title: "3. Ausência Total de Coleta e Rede",
         s3Body1: "O Histórico de Notificações não possui permissão de acesso à internet (INTERNET removida do AndroidManifest.xml). Não há SDKs de rastreamento, telemetria, analytics, publicidade ou contas de usuário.",
         s3Body2: "Nenhum conteúdo de notificação, identificador pessoal ou estatística de uso é coletado pelo desenvolvedor ou compartilhado com terceiros.",
-        s4Title: "4. Retenção, Limpeza Automática e Controle do Usuário",
+        s4Title: "4. Retenção, Backup Offline e Transferência entre Dispositivos",
         s4Body1: "Você tem controle total sobre o histórico armazenado localmente. É possível configurar a limpeza automática periódica para 7, 15 ou 30 dias (padrão) nas Configurações do aplicativo.",
         s4Body2: "Você também pode apagar todo o histórico manualmente a qualquer momento com um toque, ou desativar o acesso a notificações nas configurações do sistema Android.",
+        s4Body3: "Backup Manual Offline e Troca de Celular (D2D): o backup em nuvem (Google Drive) permanece desativado nas regras do sistema para garantir que nenhum dado seja enviado automaticamente para servidores externos. Ao trocar de aparelho, você pode utilizar a transferência direta entre dispositivos do Android (via cabo ou Wi-Fi direto) ou exportar e restaurar manualmente um arquivo de backup local (.json) pelo seletor de arquivos do sistema, mantendo tudo sob seu controle exclusivo.",
         s5Title: "5. Suporte e Contato",
         s5Body: "Em caso de dúvidas sobre esta Política de Privacidade, funcionamento das permissões ou relato de problemas, acesse o repositório oficial de suporte:",
         s5RepoLabel: "Suporte e código/documentação: ",
@@ -423,9 +425,10 @@
         s3Title: "3. Zero Data Collection & Zero Network Access",
         s3Body1: "Notification History has no internet permission (INTERNET is stripped from AndroidManifest.xml). There are no tracking SDKs, telemetry, analytics, advertisements, or user accounts.",
         s3Body2: "No notification content, personal identifier, or usage data is ever collected by the developer or shared with third parties.",
-        s4Title: "4. Retention, Automatic Cleanup & User Control",
+        s4Title: "4. Retention, Offline Backup & Device-to-Device Transfer",
         s4Body1: "You retain full control over your locally stored history. Automatic background cleanup can be configured in Settings for 7, 15, or 30 days (default).",
         s4Body2: "You may also permanently erase your entire local history at any time with a single tap, or revoke notification access in Android system settings.",
+        s4Body3: "Offline Manual Backup & Device-to-Device Transfer (D2D): cloud backup remains disabled in the system rules so no data is ever uploaded automatically to external servers. When switching phones, you can use Android's direct device-to-device transfer (via cable or direct Wi-Fi) or manually export and restore a local backup file (.json) using Android's system file picker, keeping everything strictly under your control.",
         s5Title: "5. Support & Contact",
         s5Body: "If you have questions about this Privacy Policy, Android permissions, or need support, please visit the official project repository:",
         s5RepoLabel: "Support & repository: ",
@@ -457,9 +460,10 @@
         s3Title: "3. Cero Recopilación de Datos y Cero Red",
         s3Body1: "Historial de Notificaciones no cuenta con permiso de acceso a internet (INTERNET eliminado de AndroidManifest.xml). No incluye SDKs de rastreo, telemetría, analítica, publicidad ni cuentas de usuario.",
         s3Body2: "Ningún contenido de notificación, identificador personal ni estadística de uso es recopilado por el desarrollador ni compartido con terceros.",
-        s4Title: "4. Retención, Limpieza Automática y Control del Usuario",
+        s4Title: "4. Retención, Copia Offline y Transferencia Directa entre Dispositivos",
         s4Body1: "Tienes control total sobre tu historial local. Puedes configurar la limpieza automática periódica a 7, 15 o 30 días (predeterminado) desde los Ajustes de la aplicación.",
         s4Body2: "También puedes borrar todo el historial manualmente en cualquier momento con un toque o revocar el acceso a notificaciones en los ajustes del sistema Android.",
+        s4Body3: "Copia Manual Sin Conexión y Cambio de Teléfono (D2D): la copia de seguridad en la nube permanece desactivada en las reglas del sistema para garantizar que ningún dato se envíe automáticamente a servidores externos. Al cambiar de dispositivo, puedes usar la transferencia directa de Android entre dispositivos (por cable o Wi-Fi directo) o exportar y restaurar manualmente un archivo de copia local (.json) mediante el selector de archivos del sistema, manteniendo todo bajo tu control exclusivo.",
         s5Title: "5. Soporte y Contacto",
         s5Body: "Si tienes dudas sobre esta Política de Privacidad, los permisos de Android o necesitas soporte, visita el repositorio oficial del proyecto:",
         s5RepoLabel: "Soporte y repositorio: ",
@@ -504,6 +508,7 @@
       document.getElementById("s4-title").textContent = t.s4Title;
       document.getElementById("s4-body1").textContent = t.s4Body1;
       document.getElementById("s4-body2").textContent = t.s4Body2;
+      document.getElementById("s4-body3").textContent = t.s4Body3;
 
       document.getElementById("s5-title").textContent = t.s5Title;
       document.getElementById("s5-body").textContent = t.s5Body;

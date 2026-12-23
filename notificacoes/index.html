@@ -344,6 +344,7 @@
         <p id="s4-body1"></p>
         <p id="s4-body2"></p>
         <p id="s4-body3"></p>
+        <p id="s4-backup-password"></p>
         <p id="s4-body4"></p>
         <p id="s4-body5"></p>
       </section>
@@ -387,7 +388,9 @@
         s2Body2: "As notificações recebidas são processadas e armazenadas exclusivamente em banco de dados local (SQLite/Room) no aparelho para:",
         s2List: [
           "Exibir sua linha do tempo pesquisável de notificações.",
-          "Aplicar regras configuradas pelo usuário: Anti-Spam (Cooldown), Ocultar por Palavra-Chave e Alerta Prioritário.",
+          "Aplicar regras configuradas pelo usuário: Anti-Spam (Cooldown), Ocultar por Palavra-Chave, Silenciar tudo de um app e Alerta Prioritário.",
+          "Adiar, a seu pedido, uma notificação que ainda está na barra. O horário de volta fica guardado somente no aparelho.",
+          "Reunir, se você ativar o resumo em horários, as notificações dos apps escolhidos em uma única notificação. Elas saem da barra, continuam no histórico guardado somente no aparelho e chegam juntas no horário definido.",
           "Ignorar automaticamente notificações do próprio aplicativo, eventos contínuos (ex.: reprodutores de mídia e downloads) e resumos de grupo."
         ],
         s2Body3: "Lista de apps instalados: para mostrar o nome e o ícone corretos de cada aplicativo, o app consulta a lista de aplicativos com tela inicial. Essa consulta é feita somente no aparelho, e a lista não é enviada a ninguém.",
@@ -398,8 +401,9 @@
         s4Body1: "Você tem controle total sobre o histórico armazenado localmente. É possível configurar a limpeza automática periódica para 7, 15 ou 30 dias (padrão) nas Configurações do aplicativo.",
         s4Body2: "Você também pode apagar todo o histórico manualmente a qualquer momento com um toque, ou desativar o acesso a notificações nas configurações do sistema Android.",
         s4Body3: "Backup Manual Offline e Troca de Celular (D2D): o backup em nuvem (Google Drive) permanece desativado nas regras do sistema para garantir que nenhum dado seja enviado automaticamente para servidores externos. Ao trocar de aparelho, você pode utilizar a transferência direta entre dispositivos do Android (via cabo ou Wi-Fi direto) ou exportar e restaurar manualmente um arquivo de backup local (.json) pelo seletor de arquivos do sistema, mantendo tudo sob seu controle exclusivo.",
+        s4BackupPassword: "Backup com ou sem senha: ao exportar, você pode proteger o arquivo com uma senha (recomendado). Nesse caso, o conteúdo é criptografado no próprio aparelho, e só quem tem a senha consegue abri-lo. A senha nunca é guardada pelo aplicativo nem enviada a ninguém, e não há como recuperá-la: sem ela, o backup não pode ser restaurado. Sem senha, qualquer pessoa com acesso ao arquivo pode ler as notificações. O backup inclui histórico, regras, período de retenção, lista de apps fora do histórico, a opção de esconder o conteúdo da tela e a configuração do resumo em horários.",
         s4Body4: "Bloqueio Opcional por Biometria ou Senha do Aparelho: nas Configurações, você pode ativar a proteção local de acesso (via BiometricPrompt do Android), exigindo sua biometria ou PIN/senha do dispositivo ao abrir o app ou retornar após mais de 30 segundos em segundo plano. Toda a verificação ocorre exclusivamente no sistema operacional do próprio aparelho.",
-        s4Body5: "Apps fora do histórico: você pode escolher aplicativos cujas notificações não serão guardadas. Ao excluir um aplicativo, você decide se mantém ou apaga o que já foi gravado dele. Alertas prioritários e regras de palavra-chave continuam funcionando para esses aplicativos, sem que o conteúdo seja gravado no histórico.",
+        s4Body5: "Apps fora do histórico: você pode escolher aplicativos cujas notificações não serão guardadas. Ao excluir um aplicativo, você decide se mantém ou apaga o que já foi gravado dele. Alertas prioritários, regras de palavra-chave e a regra de silenciar tudo de um app continuam funcionando para esses aplicativos, sem que o conteúdo seja gravado no histórico.",
         s5Title: "5. Suporte e Contato",
         s5Body: "Em caso de dúvidas sobre esta Política de Privacidade, funcionamento das permissões ou relato de problemas, acesse o repositório oficial de suporte:",
         s5RepoLabel: "Suporte e código/documentação: ",
@@ -425,7 +429,9 @@
         s2Body2: "Captured notifications are processed and stored exclusively in a local on-device database (SQLite/Room) to:",
         s2List: [
           "Display your local, searchable notification history timeline.",
-          "Apply user-defined rules: Anti-Spam (Cooldown), Hide by Keyword, and Priority Alert.",
+          "Apply user-defined rules: Anti-Spam (Cooldown), Hide by Keyword, Silence an Entire App, and Priority Alert.",
+          "Snooze, at your request, a notification that is still in the status bar. The return time is stored only on your device.",
+          "Gather, if you turn on the scheduled summary, notifications from the apps you choose into a single notification. They leave the status bar, stay in the history kept only on your device, and arrive together at the scheduled time.",
           "Automatically ignore the app's own notifications, ongoing system events (such as media players or downloads), and group summaries."
         ],
         s2Body3: "Installed apps list: to show the correct name and icon of each app, Notification History checks the list of apps that have a launcher screen. This check happens only on your device, and the list is not sent to anyone.",
@@ -436,8 +442,9 @@
         s4Body1: "You retain full control over your locally stored history. Automatic background cleanup can be configured in Settings for 7, 15, or 30 days (default).",
         s4Body2: "You may also permanently erase your entire local history at any time with a single tap, or revoke notification access in Android system settings.",
         s4Body3: "Offline Manual Backup & Device-to-Device Transfer (D2D): cloud backup remains disabled in the system rules so no data is ever uploaded automatically to external servers. When switching phones, you can use Android's direct device-to-device transfer (via cable or direct Wi-Fi) or manually export and restore a local backup file (.json) using Android's system file picker, keeping everything strictly under your control.",
+        s4BackupPassword: "Backup with or without a password: when exporting, you can protect the file with a password (recommended). In that case, the content is encrypted on your device, and only someone with the password can open it. The password is never saved by the app or sent to anyone, and it cannot be recovered: without it, the backup cannot be restored. Without a password, anyone with access to the file can read the notifications. The backup includes your history, rules, retention period, list of apps not saved to history, the option to hide screen content, and the scheduled summary settings.",
         s4Body4: "Optional Biometric or Device Lock Protection: in Settings, you can enable local access protection (via Android's BiometricPrompt), requiring your biometrics or device PIN/password when opening the app or returning after more than 30 seconds in the background. Verification is handled strictly on-device by the Android operating system.",
-        s4Body5: "Apps not saved to history: you can choose apps whose notifications will not be saved. When you exclude an app, you decide whether to keep or delete what was already saved from it. Priority alerts and keyword rules still work for these apps, without saving the content to your history.",
+        s4Body5: "Apps not saved to history: you can choose apps whose notifications will not be saved. When you exclude an app, you decide whether to keep or delete what was already saved from it. Priority alerts, keyword rules, and rules that silence an entire app still work for these apps, without saving the content to your history.",
         s5Title: "5. Support & Contact",
         s5Body: "If you have questions about this Privacy Policy, Android permissions, or need support, please visit the official project repository:",
         s5RepoLabel: "Support & repository: ",
@@ -463,7 +470,9 @@
         s2Body2: "Las notificaciones capturadas se procesan y guardan exclusivamente en una base de datos local (SQLite/Room) en el dispositivo para:",
         s2List: [
           "Mostrar tu línea de tiempo local y buscable de notificaciones.",
-          "Aplicar reglas configuradas por el usuario: Antispam (Cooldown), Ocultar por Palabra Clave y Alerta Prioritaria.",
+          "Aplicar reglas configuradas por el usuario: Antispam (Cooldown), Ocultar por Palabra Clave, Silenciar todo de una app y Alerta Prioritaria.",
+          "Posponer, a petición tuya, una notificación que sigue en la barra. La hora de regreso se guarda solo en el dispositivo.",
+          "Reunir, si activas el resumen programado, las notificaciones de las apps elegidas en una sola notificación. Salen de la barra, siguen en el historial guardado solo en el dispositivo y llegan juntas a la hora definida.",
           "Ignorar automáticamente notificaciones propias de la app, eventos continuos (reproductores multimedia, descargas) y resúmenes de grupo."
         ],
         s2Body3: "Lista de apps instaladas: para mostrar el nombre y el ícono correctos de cada aplicación, la app consulta la lista de aplicaciones con pantalla de inicio. Esta consulta se realiza solo en el dispositivo, y la lista no se envía a nadie.",
@@ -474,8 +483,9 @@
         s4Body1: "Tienes control total sobre tu historial local. Puedes configurar la limpieza automática periódica a 7, 15 o 30 días (predeterminado) desde los Ajustes de la aplicación.",
         s4Body2: "También puedes borrar todo el historial manualmente en cualquier momento con un toque o revocar el acceso a notificaciones en los ajustes del sistema Android.",
         s4Body3: "Copia Manual Sin Conexión y Cambio de Teléfono (D2D): la copia de seguridad en la nube permanece desactivada en las reglas del sistema para garantizar que ningún dato se envíe automáticamente a servidores externos. Al cambiar de dispositivo, puedes usar la transferencia directa de Android entre dispositivos (por cable o Wi-Fi directo) o exportar y restaurar manualmente un archivo de copia local (.json) mediante el selector de archivos del sistema, manteniendo todo bajo tu control exclusivo.",
+        s4BackupPassword: "Copia con o sin contraseña: al exportar, puedes proteger el archivo con una contraseña (recomendado). En ese caso, el contenido se cifra en el propio dispositivo y solo quien tenga la contraseña puede abrirlo. La aplicación nunca guarda la contraseña ni la envía a nadie, y no hay forma de recuperarla: sin ella, la copia no se puede restaurar. Sin contraseña, cualquier persona con acceso al archivo puede leer las notificaciones. La copia incluye el historial, las reglas, el período de retención, la lista de apps fuera del historial, la opción de ocultar el contenido de la pantalla y la configuración del resumen programado.",
         s4Body4: "Bloqueo Opcional por Biometría o Contraseña del Dispositivo: en Ajustes, puedes activar la protección local de acceso (mediante BiometricPrompt de Android), solicitando tu biometría o PIN/contraseña del dispositivo al abrir la app o regresar después de más de 30 segundos en segundo plano. Toda la verificación ocurre exclusivamente en el sistema operativo de tu teléfono.",
-        s4Body5: "Apps fuera del historial: puedes elegir aplicaciones cuyas notificaciones no se guardarán. Al excluir una aplicación, decides si mantienes o borras lo que ya se guardó de ella. Las alertas prioritarias y las reglas de palabra clave siguen funcionando para esas aplicaciones, sin guardar el contenido en el historial.",
+        s4Body5: "Apps fuera del historial: puedes elegir aplicaciones cuyas notificaciones no se guardarán. Al excluir una aplicación, decides si mantienes o borras lo que ya se guardó de ella. Las alertas prioritarias, las reglas de palabra clave y la regla de silenciar todo de una app siguen funcionando para esas aplicaciones, sin guardar el contenido en el historial.",
         s5Title: "5. Soporte y Contacto",
         s5Body: "Si tienes dudas sobre esta Política de Privacidad, los permisos de Android o necesitas soporte, visita el repositorio oficial del proyecto:",
         s5RepoLabel: "Soporte y repositorio: ",
@@ -522,6 +532,7 @@
       document.getElementById("s4-body1").textContent = t.s4Body1;
       document.getElementById("s4-body2").textContent = t.s4Body2;
       document.getElementById("s4-body3").textContent = t.s4Body3;
+      document.getElementById("s4-backup-password").textContent = t.s4BackupPassword;
       document.getElementById("s4-body4").textContent = t.s4Body4;
       document.getElementById("s4-body5").textContent = t.s4Body5;
 

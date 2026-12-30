@@ -259,7 +259,7 @@
         pageTitle: "ClearScan PDF — Política de Privacidade",
         badge: "🛡️ 100% Offline • Sem permissão de Internet",
         title: "Política de Privacidade",
-        meta: "Aplicativo: ClearScan PDF • Desenvolvedor: Maurício Matriz da Rocha • Última atualização: 29 de dezembro de 2026",
+        meta: "Aplicativo: ClearScan PDF • Desenvolvedor: Maurício Matriz da Rocha • Última atualização: 30 de dezembro de 2026",
         sections: [
           {
             heading: "1. Compromisso com a Privacidade (Zero Coleta de Dados)",
@@ -281,6 +281,7 @@
               "Todas as operações — digitalização de páginas, extração de texto (OCR on-device), geração de miniaturas, compressão de PDF, organização e edição de páginas, carimbo antifraude e aplicação de assinatura digital — ocorrem exclusivamente na memória e no armazenamento privado do seu dispositivo.",
               "Busca no conteúdo: para encontrar documentos pelo que está escrito neles, o app lê o texto dos seus PDFs em segundo plano e o guarda somente no armazenamento privado do aparelho. Esse texto fica fora do backup e da transferência entre aparelhos e é apagado quando você exclui o documento.",
               "Os documentos e a assinatura salva permanecem sob seu controle total e só saem do aparelho se e quando você tocar explicitamente em Compartilhar, para enviá-los a outro aplicativo escolhido por você, tocar em Imprimir ou criar um arquivo de backup no local que você escolher. Ao tocar em Imprimir, o documento é entregue ao serviço de impressão escolhido no Android, que pode ser de outra empresa e usar a rede; o ClearScan PDF continua sem acesso à internet. Se você salvar páginas como imagem no celular, elas ficam fora do ClearScan PDF: outros aplicativos podem vê-las, e um aplicativo de fotos com backup ativado pode enviá-las à nuvem. O app avisa antes da primeira vez.",
+              "Aviso de vencimento: se você colocar uma data de vencimento em um documento, ela fica somente no armazenamento privado do aparelho e é apagada quando você exclui o documento ou remove a data. Na transferência direta entre aparelhos, ela acompanha seus documentos. Os avisos são notificações criadas pelo próprio app no seu aparelho, sem nenhum servidor, e não dizem qual é o documento: nem nome, nem categoria, nem data.",
               "Backup Manual Offline e Transferência Direta entre Dispositivos (D2D): o ClearScan PDF não envia nem sincroniza seus documentos com a nuvem. Ao trocar de aparelho, você pode utilizar a transferência direta dispositivo a dispositivo (cabo ou Wi-Fi local) do Android ou exportar manualmente um arquivo de backup (.zip) localmente para guardá-lo e restaurá-lo onde preferir."
             ]
           },
@@ -289,7 +290,9 @@
             list: [
               "CAMERA: usada somente quando você inicia o escaneamento de um documento pela câmera.",
               "USE_BIOMETRIC / USE_FINGERPRINT: usada apenas caso você ative o bloqueio opcional por biometria ou PIN nas Configurações do app. Os dados biométricos são gerenciados exclusivamente pelo Android.",
-              "VIBRATE: usada apenas para feedback tátil discreto na interface."
+              "VIBRATE: usada apenas para feedback tátil discreto na interface.",
+              "POST_NOTIFICATIONS: usada apenas para mostrar os avisos de vencimento. No Android 13 ou mais novo, o app pede essa permissão quando você salva uma data com avisos, e funciona normalmente se você recusar.",
+              "RECEIVE_BOOT_COMPLETED: usada apenas para agendar de novo os avisos de vencimento quando o aparelho é ligado, porque o Android apaga os agendamentos ao desligar."
             ]
           },
           {
@@ -308,7 +311,7 @@
         pageTitle: "ClearScan PDF — Privacy Policy",
         badge: "🛡️ 100% Offline • No Internet Permission",
         title: "Privacy Policy",
-        meta: "App: ClearScan PDF • Developer: Maurício Matriz da Rocha • Last updated: December 29, 2026",
+        meta: "App: ClearScan PDF • Developer: Maurício Matriz da Rocha • Last updated: December 30, 2026",
         sections: [
           {
             heading: "1. Privacy Commitment (Zero Data Collection)",
@@ -330,6 +333,7 @@
               "All operations — document scanning, on-device text extraction (OCR), thumbnail generation, PDF compression, page organization and editing, security stamp watermarking, and digital signature flattening — happen exclusively in your device's local memory and private storage.",
               "Content search: to find documents by what is written in them, the app reads the text of your PDFs in the background and keeps it only in the device's private storage. This text is left out of backups and device-to-device transfers, and it is erased when you delete the document.",
               "Your documents and saved signature remain fully under your control and only leave your device if and when you explicitly tap Share to send them to another app of your choice, tap Print, or create a backup file in a location you choose. When you tap Print, the document is handed to the print service selected in Android, which may belong to another company and use the network; ClearScan PDF itself still has no internet access. If you save pages as images to your phone, they are stored outside ClearScan PDF: other apps can see them, and a photo app with backup turned on may upload them to the cloud. The app warns you before the first time.",
+              "Expiry reminders: if you set an expiry date on a document, it is kept only in the device's private storage and is erased when you delete the document or remove the date. In a direct device-to-device transfer, it goes along with your documents. Reminders are notifications created by the app itself on your device, with no server involved, and they do not say which document it is: no name, category or date.",
               "Offline Manual Backup & Direct Device-to-Device (D2D) Transfer: ClearScan PDF never uploads or syncs your documents to the cloud. When switching phones, you can use Android's direct device-to-device transfer (cable or local Wi-Fi) or manually export a local backup file (.zip) to store and restore wherever you prefer."
             ]
           },
@@ -338,7 +342,9 @@
             list: [
               "CAMERA: used solely when you start scanning a document with your camera.",
               "USE_BIOMETRIC / USE_FINGERPRINT: used only if you enable the optional biometric or device PIN lock in Settings. Biometric credentials are handled exclusively by the Android OS.",
-              "VIBRATE: used solely for subtle haptic feedback in the user interface."
+              "VIBRATE: used solely for subtle haptic feedback in the user interface.",
+              "POST_NOTIFICATIONS: used solely to show expiry reminders. On Android 13 or later, the app asks for this permission when you save a date with reminders, and it keeps working normally if you decline.",
+              "RECEIVE_BOOT_COMPLETED: used solely to schedule expiry reminders again when the device is turned on, because Android clears them when it shuts down."
             ]
           },
           {
@@ -357,7 +363,7 @@
         pageTitle: "ClearScan PDF — Política de Privacidad",
         badge: "🛡️ 100% Offline • Sin permiso de Internet",
         title: "Política de Privacidad",
-        meta: "Aplicación: ClearScan PDF • Desarrollador: Maurício Matriz da Rocha • Última actualización: 29 de diciembre de 2026",
+        meta: "Aplicación: ClearScan PDF • Desarrollador: Maurício Matriz da Rocha • Última actualización: 30 de diciembre de 2026",
         sections: [
           {
             heading: "1. Compromiso con la Privacidad (Cero Recopilación de Datos)",
@@ -379,6 +385,7 @@
               "Todas las operaciones — escaneo de documentos, extracción de texto en el dispositivo (OCR), generación de miniaturas, compresión de PDF, organización y edición de páginas, sello antifraude y aplicación de firma digital — se realizan exclusivamente en la memoria y el almacenamiento privado de tu dispositivo.",
               "Búsqueda en el contenido: para encontrar documentos por lo que está escrito en ellos, la aplicación lee el texto de tus PDF en segundo plano y lo guarda únicamente en el almacenamiento privado del dispositivo. Ese texto queda fuera de las copias de respaldo y de la transferencia entre dispositivos, y se borra cuando eliminas el documento.",
               "Tus documentos y tu firma guardada permanecen bajo tu control total y solo salen del dispositivo si y cuando tocas explícitamente Compartir, para enviarlos a otra aplicación elegida por ti, tocas Imprimir o creas un archivo de copia de seguridad en el lugar que elijas. Al tocar Imprimir, el documento se entrega al servicio de impresión elegido en Android, que puede ser de otra empresa y usar la red; ClearScan PDF sigue sin acceso a internet. Si guardas páginas como imagen en el teléfono, quedan fuera de ClearScan PDF: otras aplicaciones pueden verlas, y una aplicación de fotos con copia de seguridad activada puede subirlas a la nube. La app te avisa antes de la primera vez.",
+              "Aviso de vencimiento: si pones una fecha de vencimiento en un documento, se guarda únicamente en el almacenamiento privado del dispositivo y se borra cuando eliminas el documento o quitas la fecha. En la transferencia directa entre dispositivos, acompaña a tus documentos. Los avisos son notificaciones creadas por la propia aplicación en tu dispositivo, sin ningún servidor, y no dicen qué documento es: ni nombre, ni categoría, ni fecha.",
               "Respaldo Manual Offline y Transferencia Directa entre Dispositivos (D2D): ClearScan PDF nunca sube ni sincroniza tus documentos en la nube. Al cambiar de teléfono, puedes usar la transferencia directa dispositivo a dispositivo (cable o Wi-Fi local) de Android o exportar manualmente un archivo de respaldo (.zip) local para guardarlo y restaurarlo donde prefieras."
             ]
           },
@@ -387,7 +394,9 @@
             list: [
               "CAMERA: se utiliza únicamente cuando inicias el escaneo de un documento con la cámara.",
               "USE_BIOMETRIC / USE_FINGERPRINT: se utiliza solo si activas el bloqueo opcional por biometría o PIN en Configuración. Los datos biométricos son gestionados exclusivamente por Android.",
-              "VIBRATE: se utiliza únicamente para una respuesta háptica discreta en la interfaz."
+              "VIBRATE: se utiliza únicamente para una respuesta háptica discreta en la interfaz.",
+              "POST_NOTIFICATIONS: se utiliza únicamente para mostrar los avisos de vencimiento. En Android 13 o posterior, la aplicación pide este permiso cuando guardas una fecha con avisos, y funciona con normalidad si lo rechazas.",
+              "RECEIVE_BOOT_COMPLETED: se utiliza únicamente para volver a programar los avisos de vencimiento cuando se enciende el dispositivo, porque Android los borra al apagarse."
             ]
           },
           {
